@@ -1,0 +1,17 @@
+{
+    "Best Model": "Gradient Boosting",
+    "Results": [
+        {
+            "Model": "Random Forest",
+            "MAE": 61.44149009815414,
+            "RMSE": 73.5002467490425,
+            "R2 Score": 0.826776735826632
+        },
+        {
+            "Model": "Gradient Boosting",
+            "MAE": 53.07992641173179,
+            "RMSE": 65.34946985446499,
+            "R2 Score": 0.8630655375080554
+        }
+    ]
+}

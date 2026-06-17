@@ -1,0 +1,29 @@
+{
+    "Best Model": "Random Forest",
+    "Features": [
+        "system_load_lag_1",
+        "system_load_lag_7",
+        "net_intake_lag_1",
+        "net_intake_lag_7",
+        "system_load_mean_7",
+        "system_load_mean_14",
+        "system_load_std_7",
+        "day_of_week",
+        "month",
+        "quarter"
+    ],
+    "Results": [
+        {
+            "Model": "Random Forest",
+            "MAE": 60.39334937402187,
+            "RMSE": 78.62205995901991,
+            "R2": 0.8024356174332328
+        },
+        {
+            "Model": "Gradient Boosting",
+            "MAE": 77.61364921754524,
+            "RMSE": 97.81307749988002,
+            "R2": 0.6942167717786298
+        }
+    ]
+}
