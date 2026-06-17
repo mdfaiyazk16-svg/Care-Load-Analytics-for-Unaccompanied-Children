@@ -127,3 +127,7 @@ streamlit run app.py
 ## Project Outcome
 
 The system provides healthcare capacity insights, identifies periods of operational stress, and supports future planning through machine learning-based forecasting.
+
+
+### Streamlit deploy link
+https://system-care-load-analytics-for-unaccompanied-children.streamlit.app/
